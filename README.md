@@ -4,8 +4,6 @@
 
 Ich entwickle plattformübergreifende Anwendungen – von der Web-Plattform über die Desktop-App bis zur mobilen App. Mein Fokus liegt auf nachvollziehbaren Datenmodellen, sauberer Struktur und Produkten, die im Alltag funktionieren.
 
-**Aktuell:** Bewerbung um eine Ausbildung als **Fachinformatiker für Anwendungsentwicklung (m/w/d)** zum 01.08.2027 (früher möglich). Deutsch: Goethe-Zertifikat B1; telc B2-Prüfung abgelegt, Ergebnis ausstehend. Ich bin umzugsbereit nach Deutschland; ein Ausbildungsvisum ist erforderlich.
-
 ---
 
 ## Tech Stack
@@ -17,6 +15,8 @@ Ich entwickle plattformübergreifende Anwendungen – von der Web-Plattform übe
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -46,6 +46,17 @@ Mobile Lern-App für Deutsch (A1–B2) mit Offline-Übersetzung, OCR-Scanner, Au
 `Flutter` · `Dart` · `SQLite/Drift` · `Google ML Kit` · `TTS/STT` · `OCR`
 
 **[Google Play](https://play.google.com/store/apps/details?id=com.musno.achtung)** · **[Case Study](https://github.com/Musn0o/software-portfolio/blob/main/projects/achtung.md)**
+
+---
+
+### Bewerbungshelfer — Anschreiben-Generator & PDF-Bewerbungsmappe
+[![Bewerbungshelfer Vorschau](https://raw.githubusercontent.com/Musn0o/software-portfolio/main/assets/bewerbungshelfer-preview.png)](https://bewerbungshelfer-six.vercel.app/)
+
+Kostenloses, datenschutzfreundliches Web-Tool, das Ausbildungsbewerber:innen hilft, DIN-5008-konforme Anschreiben als PDF zu erstellen – per Copy-Paste-Prompt mit einer beliebigen KI – und Bewerbungsunterlagen zu einer komprimierten PDF zusammenzuführen. Läuft komplett im Browser ohne Uploads, mehrsprachig (DE/EN/AR), mit Bewerbungsliste und Batch-Export; live und bereits von Freunden im echten Bewerbungsprozess genutzt.
+
+`React` · `TypeScript` · `Vite` · `Tailwind` · `pdf-lib` · `pdf.js`
+
+**[Live ansehen](https://bewerbungshelfer-six.vercel.app/)** · **[Repository](https://github.com/Musn0o/Bewerbungshelfer)**
 
 ---
 
